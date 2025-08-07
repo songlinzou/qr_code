@@ -1,0 +1,39 @@
+type: edu
+files:
+  - name: src/qrcodeapi/Application.java
+    visible: true
+    learner_created: false
+  - name: src/resources/application.properties
+    visible: true
+    learner_created: false
+  - name: build.gradle
+    visible: true
+    learner_created: false
+  - name: test/QRCodeApiTest.java
+    visible: false
+    learner_created: false
+  - name: src/qrcodeapi/endpoints/QRCode.java
+    visible: true
+    learner_created: true
+  - name: src/qrcodeapi/response/Response.java
+    visible: true
+    learner_created: true
+  - name: src/qrcodeapi/endpoints/Health.java
+    visible: true
+    learner_created: true
+  - name: src/qrcodeapi/qrimage/QRImage.java
+    visible: true
+    learner_created: true
+  - name: src/qrcodeapi/error/ErrorMessage.java
+    visible: true
+    learner_created: true
+  - name: src/qrcodeapi/config/QRConfig.java
+    visible: true
+    learner_created: true
+feedback_link: https://hyperskill.org/projects/385/stages/2294/implement#comment
+status: Solved
+feedback:
+  message: Well done! You've finished the project. Select a new project on <a href="https://hyperskill.org/projects">Hyperskill</a>
+    to continue learning.
+  time: "Wed, 06 Aug 2025 23:54:01 UTC"
+record: -1
